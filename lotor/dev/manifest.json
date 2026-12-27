@@ -1,31 +1,31 @@
 {
   "product": "lotor",
   "channel": "dev",
-  "version": "0.0.0-dev.20261213214800.75bc93a4de72",
-  "published": "2026-12-13T21:49:31Z",
+  "version": "0.0.0-dev.20261227160324.b91f351bc148",
+  "published": "2026-12-27T16:04:53Z",
   "artifacts": {
     "linux/amd64": {
-      "url": "http://dl-fast.meshrunner.dev/lotor/0.0.0-dev.20261213214800.75bc93a4de72/lotor_0.0.0-dev.20261213214800.75bc93a4de72_linux_amd64.gz",
-      "sha256": "77e3bb04248274ea4bd8f223d7bad6e496562f83a7a44d1bda0e7fac5705028a",
-      "size": 7582169,
+      "url": "http://dl-fast.meshrunner.dev/lotor/0.0.0-dev.20261227160324.b91f351bc148/lotor_0.0.0-dev.20261227160324.b91f351bc148_linux_amd64.gz",
+      "sha256": "a2820b7c8f3ef44226ef499cd136c662052939a88eeba59ac82ed842430c613e",
+      "size": 7582261,
       "compression": "gzip",
-      "binary_sha256": "65ffdaee2ad7ced33e5ec6a5c80767ee05fa645b50f48e2af8acda093e6fae5e",
+      "binary_sha256": "82e3618ca691c699857968f16aa0cb47b400940b7223becfbaff1a79fc9b720d",
       "binary_size": 18292898
     },
     "linux/arm": {
-      "url": "http://dl-fast.meshrunner.dev/lotor/0.0.0-dev.20261213214800.75bc93a4de72/lotor_0.0.0-dev.20261213214800.75bc93a4de72_linux_arm.gz",
-      "sha256": "cb5089eed517d69ffa9130bd7a2dc018cb5294b04254dce81d7102d995499040",
-      "size": 7209107,
+      "url": "http://dl-fast.meshrunner.dev/lotor/0.0.0-dev.20261227160324.b91f351bc148/lotor_0.0.0-dev.20261227160324.b91f351bc148_linux_arm.gz",
+      "sha256": "ce683ae337ea53e7550f992fecf63b582f2aeba1efc3dc6a338e1bee85943ec1",
+      "size": 7209143,
       "compression": "gzip",
-      "binary_sha256": "07b2666f4ef9bd1d72b2a969b2f8c8f8485266b8f73fdda28a5afb7dd4a3104d",
+      "binary_sha256": "38a2397b8e0ca0ff5294a205b96b48e223132ec4b65d749241d73c74ba71edba",
       "binary_size": 17301666
     },
     "linux/arm64": {
-      "url": "http://dl-fast.meshrunner.dev/lotor/0.0.0-dev.20261213214800.75bc93a4de72/lotor_0.0.0-dev.20261213214800.75bc93a4de72_linux_arm64.gz",
-      "sha256": "24d31af6acf9bfef31046f4f3311adba5fc70f0abea0bf25e8295afdca738c7a",
-      "size": 7027263,
+      "url": "http://dl-fast.meshrunner.dev/lotor/0.0.0-dev.20261227160324.b91f351bc148/lotor_0.0.0-dev.20261227160324.b91f351bc148_linux_arm64.gz",
+      "sha256": "e4301779fa2e6150f379156f19d1de3110984548665db1b4cfd55fe05784ab90",
+      "size": 7026724,
       "compression": "gzip",
-      "binary_sha256": "cd4ace7f64d36ba1dd2042237a77d1d75fbb84af8d9b9c47d326183f360cc4a9",
+      "binary_sha256": "bbbf8dca2d1d1c8e914fcf699516646f9384dd232b940b918198b80db4f57b4f",
       "binary_size": 17039522
     }
   }
